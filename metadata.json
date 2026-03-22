@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CSS to JavaFX Converter",
+  "description": "Convierte código CSS estándar a CSS compatible con JavaFX, ignorando variables, media queries y propiedades no soportadas.",
+  "requestFramePermissions": []
+}
